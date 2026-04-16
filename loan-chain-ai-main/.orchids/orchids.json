@@ -1,0 +1,11 @@
+{
+  "projectId": "3ce3018f-5f94-4f2e-abb9-a168b3d7f8ec",
+  "createdAt": 1766211828540,
+  "startupCommands": [
+    "cd kyc-backend && npm start",
+    "cd backend && npm run dev",
+    "npm run dev"
+  ],
+  "vercelProjectId": "prj_miIfBYg6Mfz9ccszAt4oW3Oh80ma",
+  "deployedWithUserToken": false
+}
